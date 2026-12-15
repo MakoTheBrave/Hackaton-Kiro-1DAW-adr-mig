@@ -1,111 +1,224 @@
-<p align="center">
-  <img src="images/aws-logo.png" alt="Logotipo de AWS" height="60">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="images/cfp-logo.png" alt="Logotipo de Campus Digital FP" height="60">
-  &nbsp;&nbsp;&nbsp;&nbsp;
-  <img src="images/apser-logo.png" alt="Logotipo de Apser" height="60">
-</p>
+# Certificados de donaciones para ONG
 
-# Hackathon Kiro AWS × Campus Digital FP
+Aplicación web para que una ONG registre las donaciones económicas que recibe y emita certificados fiscales conforme al **artículo 24 de la Ley 49/2002**, de 23 de diciembre, de régimen fiscal de las entidades sin fines lucrativos y de los incentivos fiscales al mecenazgo.
 
-*Briefing interno*
+Proyecto del Hackathon Kiro AWS × Campus Digital FP. El enunciado original del reto está en [`docs/briefing-reto.md`](docs/briefing-reto.md).
 
+> **Aviso:** todos los datos de la demo son sintéticos y ficticios, y los textos legales son orientativos. No constituyen asesoramiento jurídico ni fiscal.
 
-## 1. El reto
+## Índice
 
-### Reto: Donaciones económicas con certificado fiscal
+1. [Descripción](#1-descripción)
+2. [Instalación y uso](#2-instalación-y-uso)
+3. [Desarrollo guiado por especificaciones con Kiro](#3-desarrollo-guiado-por-especificaciones-con-kiro)
+4. [Checklists de accesibilidad y diseño responsive](#4-checklists-de-accesibilidad-y-diseño-responsive)
+5. [Protección de datos y datos sintéticos](#5-protección-de-datos-y-datos-sintéticos)
+6. [Estructura del proyecto](#6-estructura-del-proyecto)
+7. [Limitaciones conocidas](#7-limitaciones-conocidas)
 
-Las ONG y entidades sociales hacen una labor enorme con recursos muy ajustados, y gran parte de su tiempo se va en tareas que la tecnología puede simplificar, como gestionar donaciones y sus certificados fiscales. En este hackathon, cada participante o pareja construye con Kiro un prototipo web funcional, siguiendo un método profesional que parte de las especificaciones.
+## 1. Descripción
 
-Objetivo: aplicación para que una ONG registre las donaciones en dinero que recibe y emita certificados válidos para que las personas donantes se deduzcan la donación en el IRPF.
+### Problema que resuelve
 
-### 2.1. Niveles del reto
+Las ONG y entidades sociales trabajan con recursos muy ajustados y dedican mucho tiempo a tareas administrativas. Una de ellas es emitir, donación a donación, los certificados que cada persona donante necesita para deducirse la aportación en el IRPF. Un certificado con datos incompletos (por ejemplo, sin la mención de irrevocabilidad o con un NIF erróneo) puede ser rechazado por la Administración tributaria.
 
-| **Nivel** | **Qué significa** |
-|---|---|
-| **Núcleo obligatorio** | Lo que debe funcionar sí o sí. Está pensado para completarse en el tiempo de desarrollo. |
-| **Mejoras** | Funcionalidades que suman puntos una vez que el núcleo funciona. |
-| **Desafío** | Para quien vaya más rápido y quiera llegar más lejos. |
+Esta aplicación permite a una entidad:
 
-*Completa primero el núcleo obligatorio: las mejoras y el desafío solo puntúan si el núcleo funciona.*
+- Mantener la **ficha de la entidad** (denominación social, NIF, domicilio fiscal y declaración de acogimiento a la Ley 49/2002).
+- Dar de alta **donantes** con validación del NIF, NIE o CIF (formato y carácter de control).
+- Registrar **donaciones en dinero**: fecha, importe, forma de pago (transferencia, tarjeta, Bizum o domiciliación) e indicador de donación periódica.
+- Emitir un **certificado individual** listo para imprimir o guardar como PDF en A4, con los requisitos del artículo 24: identificación de donante y entidad, mención del artículo 16, fecha e importe en cifra y letra, carácter dinerario, destino, irrevocabilidad, lugar y fecha de emisión, sello y código verificador.
 
-### 2.2. Funcionalidades
+### Stack
 
-#### Núcleo obligatorio
+| Tecnología | Uso |
+| --- | --- |
+| React 19 + TypeScript (modo estricto) | Interfaz de usuario y tipado |
+| Vite 6 | Servidor de desarrollo y compilación estática |
+| Tailwind CSS 3.4 | Estilos mobile-first |
+| `localStorage` | Persistencia, sin backend |
+| Vitest, React Testing Library, `fast-check`, `vitest-axe` | Herramientas de prueba instaladas (ver [limitaciones](#7-limitaciones-conocidas)) |
+| ESLint 9 | Análisis estático |
 
-- Ficha de la entidad: denominación, NIF y acogida al régimen fiscal de la Ley 49/2002.
-- Alta de donantes: nombre y apellidos o razón social, NIF y domicilio fiscal.
-- Registro de donaciones en dinero: fecha, importe y forma de pago.
-- Certificado individual de una donación en versión imprimible, con el contenido del artículo 24 de la Ley 49/2002:
-  - NIF y datos de identificación de la persona donante y de la entidad.
-  - Mención de que la entidad está incluida entre las beneficiarias del mecenazgo.
-  - Fecha e importe de la donación.
-  - Carácter irrevocable de la donación.
+Decisiones de arquitectura: enrutado propio por hash (`#/ruta`) para funcionar en GitHub Pages sin reescrituras de servidor, importes como céntimos enteros para evitar errores de coma flotante, y lógica de dominio en funciones puras (`src/lib`). Solo hay dos dependencias de ejecución: `react` y `react-dom`.
 
-#### Mejoras
+## 2. Instalación y uso
 
-- Certificado anual que agrupe las donaciones de un ejercicio.
-- Exportación a PDF.
-- Donaciones periódicas e histórico por donante.
+### Requisitos
 
-#### Desafío
+- Node.js 20 o superior y npm.
 
-- Simulador de la deducción en el IRPF según la normativa vigente, que detecte a los donantes recurrentes.
-- Exportación de los datos para el modelo 182, la declaración informativa de donativos.
+### Pasos
 
-### 2.3. Diseño accesible y responsive
+1. Clona el repositorio y entra en la carpeta:
 
-Ambos requisitos son obligatorios en su nivel mínimo. Los extras suman puntos.
+   ```bash
+   git clone https://github.com/MakoTheBrave/Hackaton-Kiro-1DAW-adr-mig.git
+   cd Hackaton-Kiro-1DAW-adr-mig
+   ```
 
-| **Requisito** | **Mínimo obligatorio** | **Extras** |
-|---|---|---|
-| **Accesibilidad (WCAG 2.1 AA)** | Uso completo con el teclado y foco visible, contraste de 4,5:1, etiquetas en los formularios, texto alternativo en las imágenes, encabezados correctos e idioma de la página. | Comprobación con lector de pantalla, ampliación al 200 %, lectura en voz alta con la voz del navegador, alto contraste, lectura fácil y reducción del movimiento. |
-| **Diseño responsive** | Se ve correctamente en un móvil (desde 320 px) y en el escritorio, sin desplazamiento horizontal, con botones cómodos de pulsar. | Vista para tableta, y tablas y gráficos adaptados a pantallas pequeñas. |
+2. Instala las dependencias:
 
-*Consejo: fija los criterios mínimos de accesibilidad en una regla de proyecto (steering) de Kiro desde el principio. Así se cumplen solos en cada pantalla que generes.*
+   ```bash
+   npm install
+   ```
 
-### 2.4. Entregables a subir a Github
+3. Arranca en local:
 
-1. Prototipo funcionando en local y demo en vivo, en el ordenador y en vista móvil.
-2. Carpeta de especificaciones de Kiro.
-3. Ficheros md de skills y steerings de Kiro.
-4. Scripts de procesamiento y creación del prototipo siguiendo buenas prácticas de limpieza, modularidad y seguridad (evitar contraseñas, secrets, api keys, etc.)
-   - (Opcional) Usar Github Pages o herramientas como Streamlit Cloud para publicar el prototipo creado
-5. Datos sintéticos utilizados en la demo (ficticios: sin datos personales ni NIF reales).
-6. Fichero README con las instrucciones para arrancar la aplicación y la lista de comprobación de accesibilidad y de diseño responsive.
-7. Pitch de 3 minutos: a quién ayuda, qué problema resuelve, cómo se ha construido y qué impacto tiene.
+   ```bash
+   npm run dev
+   ```
 
-### 2.5. Reglas comunes
+   Abre la dirección que muestra la terminal (por defecto `http://localhost:5173`). La primera vez, la aplicación carga automáticamente los datos de demo sintéticos.
 
-- **Desarrollo spec driven:** el proyecto se construye a partir de especificaciones (requisitos, diseño y lista de tareas) y se entrega la carpeta de especificaciones. Se valora usar reglas de proyecto (steering) para fijar convenciones, idioma y criterios de accesibilidad, y automatizaciones (hooks) para generar tests o documentación. Se permiten frameworks y librerías de código abierto.
-- **Protección de datos (RGPD, LOPDGDD y LSSI):** aviso legal y política de privacidad enlazados en todas las páginas, información básica y casilla de consentimiento sin marcar en los formularios, y solo los datos necesarios. Los textos legales pueden partir de un borrador de Kiro, indicando que son orientativos. Extras: registro de la versión aceptada, consulta/exportación/borrado de datos propios, datos ocultos parcialmente en listados y contraseñas cifradas.
-- **Datos sintéticos:** todos los datos de la demo deben ser ficticios. No se pueden usar datos personales reales ni NIF reales.
-- **Parejas:** en caso de participar por parejas, ambos miembros deben poder explicar cómo se ha construido la solución con Kiro.
+4. Construye para producción:
 
-## 3. Agenda del día (15-dic · 8:30–13:30)
+   ```bash
+   npm run build
+   ```
 
-| **Hora** | **Dur.** | **Bloque** | **Descripción** |
-|---|---|---|---|
-| **08:30–08:45** | 15 min | **Apertura** | Bienvenida institucional (Campus Digital FP + AWS + Apser). |
-| **08:45–09:00** | 15 min | **Briefing del reto** | Detalle del problema, criterios de evaluación y entregables. Recordatorio rápido de Kiro (kick-off realizado el día anterior) |
-| **09:00–12:00** | 3 h | **Desarrollo del hackathon** | Ideación, arquitectura, desarrollo de la solución, testing final, preparación de la demo |
-| **12:00–12:10** | 10 min | **Entrega soluciones** | Entrega de soluciones a Github |
-| **12:10–12:30** | 20 min | **Filtrado AWS** | Filtrado de las soluciones entregadas para seleccionar las finalistas / Sesión Apser. |
-| **12:30–12:55** | 25 min | **Presentaciones** | Soluciones finalistas presentan (2–3 min/solución: pitch) |
-| **12:55–13:10** | 15 min | **Deliberación** | El jurado evalúa las soluciones finalistas. |
-| **13:10–13:30** | 20 min | **Premios y cierre** | **Anuncio de ganadores y entrega de premios por Luis Mariano Mallada Bolea (DG de Planificación, Centros y FP). Foto de grupo** |
+   Genera el sitio estático en `dist/`. Para probarlo localmente:
 
-## 4. Criterios de evaluación
+   ```bash
+   npm run preview
+   ```
 
-La evaluación ponderada se aplica a cada participante o pareja finalista sobre los entregables del punto 2.4.
+### Scripts disponibles
 
-| **Criterio** | **Peso** | **Qué se valora** |
-|---|---|---|
-| **Uso de IDE y especificaciones** | 20 % | Calidad de los requisitos y del diseño, trazabilidad entre especificación y código, uso de steering, hooks y del chat de IA en todo el proceso (ver punto 2.5). |
-| **Funcionalidad** | 25 % | Que funcionen las funcionalidades del reto (incluida la validez del certificado), la robustez y la calidad del código. |
-| **Accesibilidad y diseño responsive** | 20 % | Cumplimiento de los requisitos del punto 2.3 y extras incorporados. |
-| **Protección de datos** | 10 % | Cumplimiento del requisito de protección de datos del punto 2.5 y extras incorporados. |
-| **Impacto social** | 10 % | Utilidad real para una entidad social y foco en las personas. |
-| **Presentación** | 15 % | Claridad del pitch, demo con datos realistas y respuestas al jurado. |
+| Comando | Descripción |
+| --- | --- |
+| `npm run dev` | Servidor de desarrollo |
+| `npm run build` | Comprueba tipos con `tsc --noEmit` y compila con Vite |
+| `npm run preview` | Sirve la compilación de `dist/` |
+| `npm run lint` | Ejecuta ESLint |
+| `npm test` | Ejecuta Vitest (no hay pruebas escritas todavía) |
 
-*Regla del núcleo obligatorio: la funcionalidad se valora sobre el núcleo obligatorio (hasta el 80 % de su peso). Las mejoras y el desafío completan el 20 % restante. Si el núcleo no funciona, las mejoras no puntúan.*
+### Despliegue en GitHub Pages
+
+La compilación usa como `base` el nombre del repositorio (`/Hackaton-Kiro-1DAW-adr-mig/`), definido en `vite.config.ts`. Si renombras el repositorio, actualiza la constante `REPOSITORIO`. Publica el contenido de `dist/` en GitHub Pages. Al usar rutas por hash, no hace falta configuración de servidor.
+
+### Uso de la demo
+
+- **Datos de demo:** 1 entidad ("Fundación Horizonte Verde", NIF `G00000000`), 4 donantes y 6 donaciones.
+- **Restaurar datos:** el botón "Restaurar datos de demo sintéticos" (encima del pie de página) sustituye los datos guardados por los de demo, previa confirmación.
+- **Rutas:** `#/donantes`, `#/donantes/nuevo`, `#/donaciones`, `#/donaciones/nueva`, `#/entidad`, `#/certificados/:id`, `#/aviso-legal` y `#/privacidad`.
+- **Imprimir un certificado:** en `#/donaciones`, abre el certificado de una donación y pulsa "Imprimir / Guardar PDF". En el diálogo del navegador, elige "Guardar como PDF" y papel A4.
+
+## 3. Desarrollo guiado por especificaciones con Kiro
+
+El proyecto se construyó con el método *spec-driven* de Kiro: primero requisitos, después diseño, luego tareas, y solo entonces código.
+
+### Carpetas de Kiro
+
+```
+.kiro/
+├── specs/
+│   └── certificados-donaciones-ong/
+│       ├── requirements.md   Requisitos en formato EARS
+│       ├── design.md         Arquitectura, modelos y propiedades de corrección
+│       └── tasks.md          Plan de implementación con grafo de dependencias
+└── steering/
+    ├── standards.md          Reglas de proyecto: idioma, WCAG, responsive, RGPD, seguridad
+    └── tech-stack.md         Stack, despliegue, impresión y calidad de código
+```
+
+| Carpeta | Contenido | Cómo se aplica |
+| --- | --- | --- |
+| `.kiro/specs/` | Una especificación por funcionalidad, con tres documentos enlazados | Cada tarea de `tasks.md` cita los requisitos que cubre. Cada criterio de aceptación se traza hasta el código. |
+| `.kiro/steering/` | Reglas permanentes (`inclusion: always`) que Kiro lee en cada sesión | Fijan idioma, accesibilidad y protección de datos una sola vez, para que se cumplan en cada pantalla generada. |
+| `.kiro/hooks/` | Automatizaciones disparadas por eventos del editor | **No se han definido hooks en este proyecto.** La carpeta no existe. |
+
+### Cómo se aplicó
+
+1. **Steering primero.** Se escribieron `standards.md` y `tech-stack.md` antes que nada. Las reglas de accesibilidad (WCAG 2.1 AA), responsive, RGPD/LOPDGDD/LSSI y datos sintéticos quedaron como criterio de cumplimiento obligatorio.
+2. **Requisitos.** `requirements.md` recoge 11 requisitos con criterios EARS: ficha de entidad, validación de identificadores, listado y alta de donantes, registro de donaciones, contenido del certificado, impresión, datos de demo, textos legales, accesibilidad y seguridad.
+3. **Diseño.** `design.md` define la arquitectura, los modelos de datos, el tratamiento de errores y 18 propiedades de corrección pensadas para pruebas basadas en propiedades.
+4. **Tareas.** `tasks.md` descompone el trabajo en 15 bloques con un grafo de dependencias por oleadas. Las pruebas están marcadas como opcionales (`*`).
+5. **Ejecución.** Las tareas se ejecutaron una a una mediante subagentes de Kiro. Tras cada tarea se comprobaron `tsc`, ESLint y la compilación.
+
+## 4. Checklists de accesibilidad y diseño responsive
+
+Estado de cada punto:
+
+- **Implementado:** el código cumple el criterio, comprobado por revisión estática del código y por la compilación.
+- **Pendiente de prueba manual:** requiere navegador, teclado real o lector de pantalla, y **no se ha comprobado todavía**.
+
+### Checklist de accesibilidad (WCAG 2.1 AA)
+
+| Criterio | Cómo se cumple | Estado |
+| --- | --- | --- |
+| Idioma de la página (3.1.1) | `lang="es"` en `index.html` | Implementado |
+| Estructura semántica (1.3.1) | `<header>`, `<nav>`, `<main>`, `<footer>` y un único `<h1>` por vista, sin saltar niveles | Implementado |
+| Saltar bloques (2.4.1) | Enlace "Saltar al contenido" y foco al `<main>` al cambiar de vista | Implementado |
+| Etiquetas en formularios (1.3.1, 3.3.2) | `<label for>` explícito en todos los campos y `aria-required` en los obligatorios | Implementado |
+| Identificación de errores (3.3.1, 3.3.3) | `aria-invalid`, mensaje enlazado con `aria-describedby`, `role="alert"`, texto "Error:" e icono (no solo color) | Implementado |
+| Resumen de errores y foco (3.3.1) | Resumen con enlaces a cada campo y foco al primer campo con error | Implementado |
+| Operable con teclado (2.1.1, 2.1.2) | Todos los controles son nativos o con manejo de teclado. El diálogo de confirmación atrapa el foco, se cierra con `Esc` y devuelve el foco | Pendiente de prueba manual |
+| Foco visible (2.4.7) | `:focus-visible` con anillo de 3 px de alto contraste | Implementado |
+| Contraste (1.4.3, 1.4.11) | Paleta con contraste mínimo de 4,5:1 en texto y 3:1 en componentes, calculado a mano y documentado en `src/styles/index.css` | Pendiente de prueba manual |
+| Tamaño de áreas táctiles | Botones, campos y enlaces de acción de al menos 44×44 px | Implementado |
+| Reducción de movimiento | Regla `prefers-reduced-motion: reduce` | Implementado |
+| Texto alternativo (1.1.1) | La aplicación no usa imágenes de contenido. Los iconos son decorativos con `aria-hidden` | Implementado |
+| Información sin depender del color (1.4.1) | Estados como "Periódica / recurrente" y los errores se expresan con texto | Implementado |
+| Anuncios a tecnologías de apoyo (4.1.3) | Región `aria-live` global y anuncio del número de resultados de la búsqueda | Pendiente de prueba manual |
+| Botón de mostrar/ocultar NIF | `aria-pressed` y nombre accesible "Mostrar NIF de {nombre}" | Implementado |
+| Ampliación al 200 % (1.4.4) | Unidades relativas y `clamp()` | Pendiente de prueba manual |
+| Lector de pantalla | No se ha probado con NVDA, JAWS ni VoiceOver | Pendiente de prueba manual |
+
+### Checklist de diseño responsive
+
+| Criterio | Cómo se cumple | Estado |
+| --- | --- | --- |
+| Enfoque mobile-first | Estilos base para móvil y ampliación con `sm:` y `md:` de Tailwind | Implementado |
+| Móvil, 320 px | Una columna, formularios apilados, sin `overflow-x: hidden` global | Pendiente de prueba manual |
+| Tableta, 768 px | Rejillas de dos columnas en la ficha de la entidad y los formularios | Pendiente de prueba manual |
+| Escritorio | Contenido con ancho máximo y tablas completas | Pendiente de prueba manual |
+| Tablas en pantallas pequeñas | Por debajo de 640 px cada fila se muestra como tarjeta. Si no, la tabla va en un contenedor con desplazamiento, `tabindex="0"` y nombre accesible | Implementado |
+| Sin desplazamiento horizontal de la página | Texto con `overflow-wrap` y contenedores responsive | Pendiente de prueba manual |
+| Botones cómodos de pulsar | Mínimo 44×44 px | Implementado |
+| Impresión A4 del certificado | `@page { size: A4; margin: 20mm }`, se ocultan cabecera, navegación, pie, botones y avisos, y se evitan saltos de página dentro de los bloques | Pendiente de prueba manual (vista previa de impresión) |
+
+Para completar las comprobaciones pendientes, abre las herramientas de desarrollo del navegador, activa la vista de dispositivo (320, 768 y 1280 px de ancho) y la vista previa de impresión. Recorre las pantallas solo con teclado (`Tab`, `Mayús+Tab`, `Intro`, `Esc`).
+
+## 5. Protección de datos y datos sintéticos
+
+Cumplimiento del RGPD, la LOPDGDD y la LSSI en esta aplicación:
+
+- **Aviso Legal y Política de Privacidad** enlazados desde un pie de página presente en todas las vistas (`#/aviso-legal` y `#/privacidad`). Ambos textos indican que son **orientativos y no constituyen asesoramiento jurídico**.
+- **Información de primera capa** (responsable, finalidad, base jurídica, destinatarios y derechos, con enlace a la información adicional) antes del botón de envío del formulario de alta de donantes.
+- **Casilla de consentimiento obligatoria y desmarcada por defecto** en el alta de donantes.
+- **Minimización de datos:** solo se piden nombre o razón social, identificador fiscal y domicilio fiscal, que son los datos necesarios para el certificado. No se recogen correos ni teléfonos.
+- **Enmascarado parcial del NIF** en el listado (por ejemplo, `***4567**`), con botón accesible para mostrarlo u ocultarlo.
+- **Almacenamiento local:** los datos se guardan únicamente en el navegador (`localStorage`). No se envían a ningún servidor.
+- **Seguridad:** no hay contraseñas, tokens ni claves de API en el repositorio, y el contenido introducido por el usuario se muestra siempre como texto.
+
+### Datos sintéticos
+
+Todos los datos precargados son **100 % ficticios**. Los nombres, domicilios y la entidad ("Fundación Horizonte Verde") son inventados, y los correos usan dominios reservados (`example.org`). Los identificadores fiscales tienen formato y carácter de control válidos para poder probar la validación, pero no pertenecen a personas reales. Nunca introduzcas datos personales reales en la demo: se guardan en el navegador sin cifrar.
+
+Antes de usar la aplicación con datos reales, un profesional jurídico debe revisar los textos legales.
+
+## 6. Estructura del proyecto
+
+```
+src/
+├── components/   Layout, Footer, campos de formulario, tabla responsive, diálogo, certificado...
+├── pages/        Una página por ruta (entidad, donantes, donaciones, certificado, textos legales)
+├── lib/          Dominio puro: identificadores, importes, fechas, importe en letra, búsqueda,
+│                 enmascarado, validación, código verificador y modelo del certificado
+├── services/     Persistencia en localStorage
+├── state/        Reducer y contexto de estado
+├── data/         Datos de demo y textos legales
+├── types/        Modelo de datos
+└── styles/       Tailwind, accesibilidad y reglas de impresión
+```
+
+## 7. Limitaciones conocidas
+
+- **Sin pruebas automáticas.** Las herramientas de prueba están instaladas, pero las tareas de prueba de la especificación eran opcionales y no se han escrito. `npm test` termina sin ejecutar ninguna. Las 18 propiedades de corrección de `design.md` no están verificadas automáticamente.
+- **Sin comprobación en navegador.** Las comprobaciones marcadas como "Pendiente de prueba manual" no se han hecho.
+- **El "sello digital" del certificado no es una firma electrónica cualificada.** Es un bloque visual con un código verificador calculado a partir de los datos de la donación.
+- **El destino de la donación es un texto fijo** derivado de la entidad ("fines de interés general recogidos en los estatutos"). La ficha de la entidad no tiene un campo para personalizarlo.
+- **Alcance:** solo se ha implementado el núcleo obligatorio del reto. No incluye certificado anual, modelo 182 ni simulador del IRPF.
+- **Dependencias:** `npm audit` informa de vulnerabilidades en dependencias de desarrollo que no se han revisado.
+- **Sin hooks de Kiro** definidos.
