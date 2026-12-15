@@ -6,17 +6,17 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
 
 ## Tasks
 
-- [ ] 1. Preparar el proyecto
-  - [-] 1.1 Crear el proyecto Vite con React y TypeScript estricto, Tailwind CSS, ESLint y Vitest con `fast-check`, React Testing Library, jsdom y `vitest-axe`
+- [x] 1. Preparar el proyecto
+  - [x] 1.1 Crear el proyecto Vite con React y TypeScript estricto, Tailwind CSS, ESLint y Vitest con `fast-check`, React Testing Library, jsdom y `vitest-axe`
     - Configurar `base` de Vite para GitHub Pages, scripts `dev`, `build`, `preview` y `test`, `lang="es"` en `index.html` y `.gitignore`
     - Crear las carpetas `components`, `pages`, `lib`, `services`, `state`, `data` y `types`, y los tipos del modelo de datos en `src/types/index.ts`
     - _Requirements: 10.1, 11.1, 11.3, 11.6, 11.7_
-  - [~] 1.2 Crear los estilos base en `src/styles/index.css`
+  - [x] 1.2 Crear los estilos base en `src/styles/index.css`
     - Definir la paleta con contraste mínimo, `:focus-visible` de alto contraste, tamaños mínimos de 44x44 px, `prefers-reduced-motion` y las reglas `@page` y `@media print` para A4
     - _Requirements: 7.3, 7.4, 7.5, 7.6, 10.3, 10.4, 10.5, 10.6, 10.8_
 
 - [ ] 2. Implementar el dominio puro en `src/lib`
-  - [~] 2.1 Implementar `identifiers.ts` con `normalizarIdentificador` y `validarIdentificador` para NIF, NIE y CIF
+  - [x] 2.1 Implementar `identifiers.ts` con `normalizarIdentificador` y `validarIdentificador` para NIF, NIE y CIF
     - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5_
   - [ ]* 2.2 Escribir la prueba de propiedades de validez de identificadores
     - **Property 1: Validez de identificadores fiscales**
@@ -24,7 +24,7 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
   - [ ]* 2.3 Escribir la prueba de propiedades de normalización de identificadores
     - **Property 2: Normalización de identificadores**
     - **Validates: Requirements 2.5**
-  - [~] 2.4 Implementar `money.ts` con `parsearImporte`, `formatearEuros` y `parsearEuros`
+  - [x] 2.4 Implementar `money.ts` con `parsearImporte`, `formatearEuros` y `parsearEuros`
     - _Requirements: 5.5, 5.6, 5.11, 6.4_
   - [ ]* 2.5 Escribir la prueba de propiedades de validación del importe
     - **Property 10: Validación del importe**
@@ -32,18 +32,18 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
   - [ ]* 2.6 Escribir la prueba de propiedades de ida y vuelta del formato de euros
     - **Property 12: Ida y vuelta del formato de euros**
     - **Validates: Requirements 5.11, 6.4**
-  - [~] 2.7 Implementar `dates.ts` con `validarFechaDonacion` y `formatearFechaLarga`
+  - [x] 2.7 Implementar `dates.ts` con `validarFechaDonacion` y `formatearFechaLarga`
     - _Requirements: 5.7, 6.4_
   - [ ]* 2.8 Escribir la prueba de propiedades de validación de la fecha de la Donación
     - **Property 11: Validación de la fecha de la Donación**
     - **Validates: Requirements 5.7**
-  - [~] 2.9 Implementar `moneyWords.ts` con `importeEnLetra` en español de España
+  - [x] 2.9 Implementar `moneyWords.ts` con `importeEnLetra` en español de España
     - Cubrir apócopes ("un", "veintiún"), "mil", "millón" y "céntimos"
     - _Requirements: 6.5_
   - [ ]* 2.10 Escribir la prueba de propiedades del importe en letra con un intérprete de referencia en las pruebas
     - **Property 13: El importe en letra es coherente con la cifra**
     - **Validates: Requirements 6.5**
-  - [~] 2.11 Implementar `mask.ts` (`enmascararIdentificador` y la función pura de alternar visibilidad) y `search.ts` (`normalizarBusqueda` y `filtrarDonantes`)
+  - [x] 2.11 Implementar `mask.ts` (`enmascararIdentificador` y la función pura de alternar visibilidad) y `search.ts` (`normalizarBusqueda` y `filtrarDonantes`)
     - _Requirements: 3.2, 3.6, 3.7_
   - [ ]* 2.12 Escribir la prueba de propiedades del filtro frente al modelo de referencia
     - **Property 7: El filtro de Donantes coincide con el modelo de referencia**
@@ -52,7 +52,7 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
     - **Property 8: El enmascarado oculta el identificador**
     - **Property 9: Mostrar y ocultar es reversible**
     - **Validates: Requirements 3.6, 3.7**
-  - [~] 2.14 Implementar `verifier.ts` con `codigoVerificador` determinista (formato `CV-XXXX-XXXX-XXXX`) y `ids.ts` para identificadores internos únicos
+  - [x] 2.14 Implementar `verifier.ts` con `codigoVerificador` determinista (formato `CV-XXXX-XXXX-XXXX`) y `ids.ts` para identificadores internos únicos
     - _Requirements: 4.10, 5.10, 6.9, 6.10_
   - [ ]* 2.15 Escribir la prueba de propiedades del Código Verificador
     - **Property 15: El Código Verificador es estable y único**

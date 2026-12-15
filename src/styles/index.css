@@ -1,0 +1,158 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Estilos base de la aplicación (mobile-first, WCAG 2.1 AA).
+ *
+ * Paleta documentada con su contraste (relación de luminancia WCAG) para poder
+ * comprobarlo por cálculo. Los valores hexadecimales son la fuente de verdad:
+ *   --color-texto         #1f2937 sobre #ffffff  -> 14,7:1  (mín. 4,5:1)
+ *   --color-texto-suave   #4b5563 sobre #ffffff  ->  7,6:1  (mín. 4,5:1)
+ *   --color-primario      #1d4ed8 sobre #ffffff  ->  6,7:1  (texto y componentes)
+ *   --color-sobre-primario #ffffff sobre #1d4ed8 ->  6,7:1  (mín. 4,5:1)
+ *   --color-borde         #6b7280 sobre #ffffff  ->  4,8:1  (componentes, mín. 3:1)
+ *   --color-error         #b91c1c sobre #ffffff  ->  6,5:1  (mín. 4,5:1)
+ *   --color-exito         #166534 sobre #ffffff  ->  7,1:1  (mín. 4,5:1)
+ *   --color-foco          #1e3a8a sobre #ffffff  -> 10,4:1  (mín. 3:1)
+ */
+:root {
+  --color-fondo: #ffffff;
+  --color-fondo-suave: #f3f4f6;
+  --color-texto: #1f2937;
+  --color-texto-suave: #4b5563;
+  --color-primario: #1d4ed8;
+  --color-sobre-primario: #ffffff;
+  --color-borde: #6b7280;
+  --color-error: #b91c1c;
+  --color-exito: #166534;
+  --color-foco: #1e3a8a;
+
+  --tamano-minimo-tactil: 44px;
+  --anillo-foco: 3px;
+  --separacion-foco: 2px;
+}
+
+@layer base {
+  html {
+    /* Unidades relativas para permitir zoom hasta el 200 % sin pérdida. */
+    font-size: 100%;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--color-fondo);
+    color: var(--color-texto);
+    /* Tipografía fluida desde 320 px hasta escritorio. */
+    font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem);
+    line-height: 1.5;
+    /* Se evita overflow-x: hidden global; el contenido debe ajustarse. */
+    overflow-wrap: anywhere;
+  }
+
+  img,
+  svg {
+    max-width: 100%;
+    height: auto;
+  }
+
+  a {
+    color: var(--color-primario);
+    text-decoration: underline;
+  }
+
+  /* Foco visible de alto contraste (anillo de 3 px, separación de 2 px).
+     El doble anillo (foco + blanco) mantiene el contraste sobre fondos oscuros. */
+  :focus-visible {
+    outline: var(--anillo-foco) solid var(--color-foco);
+    outline-offset: var(--separacion-foco);
+    box-shadow: 0 0 0 calc(var(--anillo-foco) + var(--separacion-foco)) var(--color-fondo);
+  }
+
+  /* Áreas táctiles mínimas de 44x44 px. */
+  button,
+  [role='button'],
+  select,
+  textarea,
+  input:not([type='checkbox']):not([type='radio']),
+  .btn {
+    min-height: var(--tamano-minimo-tactil);
+    min-width: var(--tamano-minimo-tactil);
+  }
+
+  button,
+  [role='button'],
+  .btn {
+    cursor: pointer;
+  }
+
+  /* Casillas y botones de opción con tamaño táctil suficiente. */
+  input[type='checkbox'],
+  input[type='radio'] {
+    width: 1.5rem;
+    height: 1.5rem;
+    flex-shrink: 0;
+  }
+
+  /* Enlaces de acción con área táctil mínima (enlaces de navegación y botones). */
+  nav a,
+  a.btn {
+    display: inline-flex;
+    align-items: center;
+    min-height: var(--tamano-minimo-tactil);
+    min-width: var(--tamano-minimo-tactil);
+  }
+}
+
+/* Reduce o desactiva animaciones y transiciones si el usuario lo solicita. */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Impresión y PDF en A4. */
+@page {
+  size: A4;
+  margin: 20mm;
+}
+
+@media print {
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 12pt;
+  }
+
+  /* Se oculta todo lo que no forma parte del certificado. */
+  header,
+  nav,
+  footer,
+  .no-print,
+  button {
+    display: none !important;
+  }
+
+  .certificado {
+    box-shadow: none !important;
+    border: none !important;
+    overflow: visible !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+
+  .certificado section {
+    break-inside: avoid;
+  }
+
+  a {
+    color: #000000;
+  }
+}

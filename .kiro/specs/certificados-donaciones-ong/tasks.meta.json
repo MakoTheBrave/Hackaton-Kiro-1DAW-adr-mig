@@ -11,6 +11,11 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326775652
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797327859152
       }
     ],
     "1.2 Crear los estilos base en `src/styles/index.css`": [
@@ -18,6 +23,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326761739
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797327865253
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797327986370
       }
     ],
     "2.1 Implementar `identifiers.ts` con `normalizarIdentificador` y `validarIdentificador` para NIF, NIE y CIF": [
@@ -25,6 +40,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326761849
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797327992995
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328558776
       }
     ],
     "2.4 Implementar `money.ts` con `parsearImporte`, `formatearEuros` y `parsearEuros`": [
@@ -32,6 +57,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326761939
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328564392
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328656501
       }
     ],
     "2.7 Implementar `dates.ts` con `validarFechaDonacion` y `formatearFechaLarga`": [
@@ -39,6 +74,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326762029
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328661463
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328717633
       }
     ],
     "2.9 Implementar `moneyWords.ts` con `importeEnLetra` en español de España": [
@@ -46,6 +91,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326762119
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328723889
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328798342
       }
     ],
     "2.11 Implementar `mask.ts` (`enmascararIdentificador` y la función pura de alternar visibilidad) y `search.ts` (`normalizarBusqueda` y `filtrarDonantes`)": [
@@ -53,6 +108,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326762231
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328804958
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328867526
       }
     ],
     "2.14 Implementar `verifier.ts` con `codigoVerificador` determinista (formato `CV-XXXX-XXXX-XXXX`) y `ids.ts` para identificadores internos únicos": [
@@ -60,6 +125,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326762336
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328873871
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328963538
       }
     ],
     "3. Checkpoint: dominio puro": [
@@ -186,6 +261,13 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326764351
+      }
+    ],
+    "1. Preparar el proyecto": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797327986461
       }
     ]
   }
