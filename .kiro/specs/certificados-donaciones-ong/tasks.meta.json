@@ -198,6 +198,11 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797329427580
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329531224
       }
     ],
     "5.1 Implementar `lib/validation.ts` con `validarEntidad`, `validarDonante` y `validarDonacion`, con mensajes en español de España": [
@@ -222,6 +227,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326763142
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329538181
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329609154
       }
     ],
     "7. Checkpoint: estado, persistencia y certificado": [
@@ -229,6 +244,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326763222
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329801489
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329837293
       }
     ],
     "8.1 Implementar `lib/hashRouter.ts`, `Layout`, `Footer`, `LiveRegion`, `TextField`, `SelectField`, `CheckboxField`, `ResponsiveTable` y `DataProtectionNotice`": [
@@ -236,6 +261,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326763304
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329619352
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329796566
       }
     ],
     "8.2 Implementar `AvisoLegalPage` y `PrivacidadPage`": [
@@ -243,6 +278,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326763386
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329842605
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329893086
       }
     ],
     "9.1 Implementar `EntidadPage` con vista de detalle y formulario de edición": [
@@ -250,6 +295,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326763480
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329900108
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330014556
       }
     ],
     "10.1 Implementar `DonantesPage` con listado, búsqueda y `MaskedIdentifier`": [
@@ -257,6 +312,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326763582
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330020540
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330100723
       }
     ],
     "10.2 Implementar `DonanteNuevoPage` con formulario de alta, Cláusula Informativa y consentimiento desmarcado por defecto": [
@@ -264,6 +329,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326763680
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330107345
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330204387
       }
     ],
     "11.1 Implementar `DonacionNuevaPage` con formulario, acceso rápido para crear Donante y regreso con el Donante seleccionado": [
@@ -271,6 +346,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326763768
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330214220
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330352681
       }
     ],
     "11.2 Implementar `DonacionesPage` con listado, importe en formato español, indicador de periodicidad y enlace al Certificado": [
@@ -278,6 +363,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326763931
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330358732
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330428558
       }
     ],
     "12.1 Implementar `CertificadoPage` y `CertificadoDocumento` con botón \"Imprimir / Guardar PDF\" que llama a `window.print()`": [
@@ -285,6 +380,11 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326764074
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330439211
       }
     ],
     "13.1 Implementar `ConfirmDialog` accesible y el botón \"Restaurar datos de demo sintéticos\", con aviso de datos de demostración y de fallo del almacén": [
@@ -327,6 +427,48 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797329248559
+      }
+    ],
+    "4. Implementar datos de demo, persistencia y estado": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329531344
+      }
+    ],
+    "6. Implementar el modelo del certificado": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329609443
+      }
+    ],
+    "8. Implementar la estructura de la interfaz y los textos legales": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329893206
+      }
+    ],
+    "9. Implementar la Ficha de la Entidad": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330014687
+      }
+    ],
+    "10. Implementar la gestión de Donantes": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330204576
+      }
+    ],
+    "11. Implementar el registro de Donaciones": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330428644
       }
     ]
   }

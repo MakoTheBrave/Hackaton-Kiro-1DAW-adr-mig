@@ -128,31 +128,90 @@
   body {
     background: #ffffff !important;
     color: #000000 !important;
-    font-size: 12pt;
+    font-size: 11.5pt;
+    line-height: 1.4;
+    height: auto !important;
+    overflow: visible !important;
   }
 
-  /* Se oculta todo lo que no forma parte del certificado. */
+  /*
+   * Estructura del Layout al imprimir: solo queda visible
+   * div (raíz) > main > article.certificado.
+   * Se ocultan cabecera y navegación principal, enlace "Saltar al contenido",
+   * avisos de carga/guardado, región aria-live global, pie legal, botones y
+   * enlaces de navegación. Se ocultan con display:none (no se imprimen ni
+   * ocupan espacio).
+   */
   header,
   nav,
   footer,
   .no-print,
-  button {
+  [aria-live],
+  [role='alert'],
+  [role='status'],
+  button,
+  a[href='#contenido'] {
     display: none !important;
+  }
+
+  /* Sin altura mínima de pantalla ni márgenes del contenedor: evita páginas en blanco. */
+  #root > div {
+    display: block !important;
+    min-height: 0 !important;
+  }
+
+  main {
+    max-width: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    outline: none !important;
   }
 
   .certificado {
     box-shadow: none !important;
     border: none !important;
+    border-radius: 0 !important;
+    padding: 0 !important;
+    max-width: none !important;
+    width: 100% !important;
     overflow: visible !important;
     background: #ffffff !important;
     color: #000000 !important;
+    font-size: 11.5pt;
+  }
+
+  .certificado h1 {
+    font-size: 18pt;
+  }
+
+  .certificado h2 {
+    font-size: 13pt;
+  }
+
+  .certificado,
+  .certificado * {
+    color: #000000 !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
   }
 
   .certificado section {
     break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .certificado h1,
+  .certificado h2 {
+    break-after: avoid;
+  }
+
+  /* No se imprime la URL de los enlaces. */
+  a[href]::after {
+    content: none !important;
   }
 
   a {
     color: #000000;
+    text-decoration: none;
   }
 }

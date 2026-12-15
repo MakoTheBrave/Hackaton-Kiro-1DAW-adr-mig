@@ -61,7 +61,7 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
 - [x] 3. Checkpoint: dominio puro
   - Ejecutar las pruebas con `vitest --run` y comprobar que pasan. Preguntar al usuario si surgen dudas.
 
-- [ ] 4. Implementar datos de demo, persistencia y estado
+- [x] 4. Implementar datos de demo, persistencia y estado
   - [x] 4.1 Crear `data/demo.ts` y `data/legalTexts.ts`
     - 1 Entidad "Fundación Horizonte Verde" con NIF `G00000000`, 4 Donantes (una persona jurídica y un NIE) y 6 Donaciones que cubren las cuatro Formas de Pago y al menos una recurrente, todo sintético
     - Redactar el Aviso Legal y la Política de Privacidad completos, indicando que son textos orientativos y que los datos se guardan solo en el navegador
@@ -75,7 +75,7 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
   - [ ]* 4.4 Escribir la prueba de propiedades de carga robusta del almacén
     - **Property 17: La carga del almacén nunca falla y siempre devuelve un estado válido**
     - **Validates: Requirements 8.1, 8.9, 11.4**
-  - [-] 4.5 Implementar `state/reducer.ts` y `state/AppStateContext.tsx`
+  - [x] 4.5 Implementar `state/reducer.ts` y `state/AppStateContext.tsx`
     - Acciones `entidad/guardar`, `donante/crear`, `donacion/crear` y `demo/restaurar`, persistencia en cada cambio y aviso si falla el almacén
     - _Requirements: 1.3, 4.10, 5.10, 8.1, 8.6, 8.10_
   - [ ]* 4.6 Escribir la prueba de propiedades de unicidad de identificadores internos
@@ -96,8 +96,8 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
     - **Property 5: Rechazo de identificador de Donante duplicado**
     - **Validates: Requirements 4.9**
 
-- [ ] 6. Implementar el modelo del certificado
-  - [~] 6.1 Implementar `lib/certificate.ts` con `construirCertificado` y `CertificadoModelo`
+- [x] 6. Implementar el modelo del certificado
+  - [x] 6.1 Implementar `lib/certificate.ts` con `construirCertificado` y `CertificadoModelo`
     - Incluir datos de Donante y Entidad, mención del artículo 16, fecha, importe en cifra y letra, "en dinero", destino, irrevocabilidad, mención de periodicidad, lugar y fecha de emisión, sello y Código Verificador
     - Devolver `entidad_sin_regimen`, `donacion_inexistente` o `donante_inexistente` cuando corresponda
     - _Requirements: 6.1, 6.2, 6.3, 6.4, 6.5, 6.6, 6.7, 6.8, 6.9, 6.10, 6.11, 6.12, 6.13_
@@ -108,50 +108,50 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
     - **Property 16: La mención de periodicidad refleja la Donación**
     - **Validates: Requirements 6.11**
 
-- [~] 7. Checkpoint: estado, persistencia y certificado
+- [x] 7. Checkpoint: estado, persistencia y certificado
   - Ejecutar las pruebas con `vitest --run` y comprobar que pasan. Preguntar al usuario si surgen dudas.
 
-- [ ] 8. Implementar la estructura de la interfaz y los textos legales
-  - [~] 8.1 Implementar `lib/hashRouter.ts`, `Layout`, `Footer`, `LiveRegion`, `TextField`, `SelectField`, `CheckboxField`, `ResponsiveTable` y `DataProtectionNotice`
+- [x] 8. Implementar la estructura de la interfaz y los textos legales
+  - [x] 8.1 Implementar `lib/hashRouter.ts`, `Layout`, `Footer`, `LiveRegion`, `TextField`, `SelectField`, `CheckboxField`, `ResponsiveTable` y `DataProtectionNotice`
     - `<header>`, `<nav>`, `<main>`, `<footer>` persistente, un `<h1>` por vista, enlace "Saltar al contenido", página "No encontrada" y `App.tsx` con las rutas
     - _Requirements: 4.2, 4.4, 9.1, 9.2, 10.2, 10.7, 10.9, 11.2, 11.5_
-  - [~] 8.2 Implementar `AvisoLegalPage` y `PrivacidadPage`
+  - [x] 8.2 Implementar `AvisoLegalPage` y `PrivacidadPage`
     - _Requirements: 9.2, 9.3, 9.4, 9.5, 9.6, 9.7_
   - [ ]* 8.3 Escribir pruebas de componente y de accesibilidad de la estructura
     - Comprobar landmarks, `lang="es"`, un solo `<h1>` por vista, Pie Legal en todas las vistas, enlaces legales, escape de HTML y `vitest-axe`
     - _Requirements: 9.1, 9.2, 9.3, 9.4, 9.5, 9.6, 10.1, 10.2, 11.5_
 
-- [ ] 9. Implementar la Ficha de la Entidad
-  - [~] 9.1 Implementar `EntidadPage` con vista de detalle y formulario de edición
+- [x] 9. Implementar la Ficha de la Entidad
+  - [x] 9.1 Implementar `EntidadPage` con vista de detalle y formulario de edición
     - Mostrar errores enlazados con `aria-describedby` y mover el foco al primer error
     - _Requirements: 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.7, 1.8_
   - [ ]* 9.2 Escribir pruebas de componente de la Ficha de la Entidad
     - Campos y etiquetas, errores, edición de la Entidad preconfigurada y persistencia
     - _Requirements: 1.1, 1.2, 1.4, 1.6, 1.7, 1.8_
 
-- [ ] 10. Implementar la gestión de Donantes
-  - [~] 10.1 Implementar `DonantesPage` con listado, búsqueda y `MaskedIdentifier`
+- [x] 10. Implementar la gestión de Donantes
+  - [x] 10.1 Implementar `DonantesPage` con listado, búsqueda y `MaskedIdentifier`
     - Búsqueda con etiqueta, anuncio `aria-live` del número de resultados, mensaje sin resultados, NIF enmascarado por defecto y botón con `aria-pressed`
     - _Requirements: 3.1, 3.2, 3.3, 3.4, 3.5, 3.6, 3.7, 3.8, 3.9_
-  - [~] 10.2 Implementar `DonanteNuevoPage` con formulario de alta, Cláusula Informativa y consentimiento desmarcado por defecto
+  - [x] 10.2 Implementar `DonanteNuevoPage` con formulario de alta, Cláusula Informativa y consentimiento desmarcado por defecto
     - Soportar `?volverA=donacion`, anunciar la creación y mover el foco al primer error
     - _Requirements: 4.1, 4.2, 4.3, 4.4, 4.5, 4.6, 4.7, 4.8, 4.9, 4.10, 4.11, 4.12_
   - [ ]* 10.3 Escribir pruebas de componente del listado y del alta de Donantes
     - Búsqueda, enmascarado y alternancia, consentimiento desmarcado, errores, foco y anuncio de creación
     - _Requirements: 3.3, 3.5, 3.7, 3.8, 4.2, 4.5, 4.6, 4.11, 4.12_
 
-- [ ] 11. Implementar el registro de Donaciones
-  - [~] 11.1 Implementar `DonacionNuevaPage` con formulario, acceso rápido para crear Donante y regreso con el Donante seleccionado
+- [x] 11. Implementar el registro de Donaciones
+  - [x] 11.1 Implementar `DonacionNuevaPage` con formulario, acceso rápido para crear Donante y regreso con el Donante seleccionado
     - Casilla "Donación periódica / recurrente" desmarcada por defecto y las cuatro Formas de Pago
     - _Requirements: 5.1, 5.2, 5.3, 5.4, 5.5, 5.6, 5.7, 5.8, 5.9, 5.10_
-  - [~] 11.2 Implementar `DonacionesPage` con listado, importe en formato español, indicador de periodicidad y enlace al Certificado
+  - [x] 11.2 Implementar `DonacionesPage` con listado, importe en formato español, indicador de periodicidad y enlace al Certificado
     - _Requirements: 5.11, 5.12_
   - [ ]* 11.3 Escribir pruebas de componente del registro de Donaciones
     - Campos, opciones, recurrente desmarcado, errores, acceso rápido y listado
     - _Requirements: 5.1, 5.2, 5.3, 5.4, 5.8, 5.9, 5.11, 5.12_
 
 - [ ] 12. Implementar la vista del Certificado imprimible
-  - [~] 12.1 Implementar `CertificadoPage` y `CertificadoDocumento` con botón "Imprimir / Guardar PDF" que llama a `window.print()`
+  - [-] 12.1 Implementar `CertificadoPage` y `CertificadoDocumento` con botón "Imprimir / Guardar PDF" que llama a `window.print()`
     - Mensajes de error para Entidad sin acogimiento y para Donación o Donante inexistentes, y ocultación de controles al imprimir
     - _Requirements: 6.12, 6.13, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7_
   - [ ]* 12.2 Escribir pruebas de componente del Certificado
