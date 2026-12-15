@@ -385,6 +385,11 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797330439211
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330533310
       }
     ],
     "13.1 Implementar `ConfirmDialog` accesible y el botón \"Restaurar datos de demo sintéticos\", con aviso de datos de demostración y de fallo del almacén": [
@@ -392,6 +397,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326764186
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330540799
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330658325
       }
     ],
     "14.2 Ejecutar `vitest --run`, ESLint y `vite build`, buscar secretos en el repositorio y revisar manualmente teclado, 320 px y la vista previa de impresión en A4": [
@@ -399,6 +414,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326764276
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330665927
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330800799
       }
     ],
     "15. Checkpoint final": [
@@ -406,6 +431,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326764351
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330804990
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330860928
       }
     ],
     "1. Preparar el proyecto": [
@@ -469,6 +504,27 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797330428644
+      }
+    ],
+    "12. Implementar la vista del Certificado imprimible": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330533381
+      }
+    ],
+    "13. Implementar la restauración de datos de demo": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330658421
+      }
+    ],
+    "14. Integrar y verificar": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797330800932
       }
     ]
   }

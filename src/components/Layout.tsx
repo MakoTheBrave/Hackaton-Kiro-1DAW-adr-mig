@@ -1,7 +1,8 @@
-import { useEffect, useRef, type MouseEvent, type ReactNode } from 'react';
-import { useAnuncio } from '../lib/announcer';
+import { useEffect, useRef, useState, type MouseEvent, type ReactNode } from 'react';
+import { anunciar, useAnuncio } from '../lib/announcer';
 import { useHashRoute } from '../lib/hashRouter';
 import { useAppState } from '../state/AppStateContext';
+import { ConfirmDialog } from './ConfirmDialog';
 import { Footer } from './Footer';
 import { LiveRegion } from './LiveRegion';
 
@@ -33,7 +34,8 @@ function estaActivo(destino: string, ruta: string): boolean {
 
 export function Layout({ children }: { children: ReactNode }) {
   const { ruta } = useHashRoute();
-  const { avisoCarga, falloGuardado } = useAppState();
+  const { avisoCarga, falloGuardado, despachar } = useAppState();
+  const [confirmando, setConfirmando] = useState(false);
   const anuncio = useAnuncio();
   const principal = useRef<HTMLElement>(null);
   const primeraVista = useRef(true);
@@ -49,6 +51,12 @@ export function Layout({ children }: { children: ReactNode }) {
     }
     principal.current?.focus();
   }, [ruta]);
+
+  function restaurar() {
+    despachar({ tipo: 'demo/restaurar' });
+    setConfirmando(false);
+    anunciar('Se han restaurado los datos de demo sintéticos.');
+  }
 
   // El enlace "#contenido" no puede usar el hash real: lo ocuparía el enrutador.
   function saltarAlContenido(evento: MouseEvent<HTMLAnchorElement>) {
@@ -99,6 +107,25 @@ export function Layout({ children }: { children: ReactNode }) {
       <main id="contenido" ref={principal} tabIndex={-1} className="mx-auto w-full max-w-5xl flex-1 px-4 py-6">
         {children}
       </main>
+      <div className="no-print mx-auto w-full max-w-5xl px-4 pb-4">
+        <button
+          type="button"
+          onClick={() => setConfirmando(true)}
+          className="min-h-11 min-w-11 rounded border-2 border-[color:var(--color-borde)] bg-white px-4 py-2 font-semibold"
+        >
+          Restaurar datos de demo sintéticos
+        </button>
+      </div>
+      {confirmando ? (
+        <ConfirmDialog
+          titulo="Restaurar datos de demo sintéticos"
+          descripcion="Se reemplazarán todos los datos guardados (entidad, donantes y donaciones) por los datos de demostración. Esta acción no se puede deshacer."
+          textoConfirmar="Confirmar"
+          textoCancelar="Cancelar"
+          onConfirmar={restaurar}
+          onCancelar={() => setConfirmando(false)}
+        />
+      ) : null}
       <LiveRegion mensaje={anuncio} />
       <Footer />
     </div>

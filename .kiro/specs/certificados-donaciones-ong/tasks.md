@@ -150,30 +150,30 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
     - Campos, opciones, recurrente desmarcado, errores, acceso rápido y listado
     - _Requirements: 5.1, 5.2, 5.3, 5.4, 5.8, 5.9, 5.11, 5.12_
 
-- [ ] 12. Implementar la vista del Certificado imprimible
-  - [-] 12.1 Implementar `CertificadoPage` y `CertificadoDocumento` con botón "Imprimir / Guardar PDF" que llama a `window.print()`
+- [x] 12. Implementar la vista del Certificado imprimible
+  - [x] 12.1 Implementar `CertificadoPage` y `CertificadoDocumento` con botón "Imprimir / Guardar PDF" que llama a `window.print()`
     - Mensajes de error para Entidad sin acogimiento y para Donación o Donante inexistentes, y ocultación de controles al imprimir
     - _Requirements: 6.12, 6.13, 7.1, 7.2, 7.3, 7.4, 7.5, 7.6, 7.7_
   - [ ]* 12.2 Escribir pruebas de componente del Certificado
     - Textos fijos del artículo 16, dinero, destino e irrevocabilidad, llamada a `window.print`, mensajes de error y nombre accesible del botón
     - _Requirements: 6.3, 6.6, 6.7, 6.8, 6.12, 6.13, 7.2, 7.7_
 
-- [ ] 13. Implementar la restauración de datos de demo
-  - [~] 13.1 Implementar `ConfirmDialog` accesible y el botón "Restaurar datos de demo sintéticos", con aviso de datos de demostración y de fallo del almacén
+- [x] 13. Implementar la restauración de datos de demo
+  - [x] 13.1 Implementar `ConfirmDialog` accesible y el botón "Restaurar datos de demo sintéticos", con aviso de datos de demostración y de fallo del almacén
     - Foco atrapado, cierre con `Esc` y devolución del foco al botón que lo abrió
     - _Requirements: 8.6, 8.7, 8.8, 8.9, 8.10_
   - [ ]* 13.2 Escribir pruebas de componente del diálogo y de la restauración
     - Confirmar, cancelar, `Esc`, foco devuelto y aviso de datos inválidos
     - _Requirements: 8.6, 8.7, 8.8, 8.9_
 
-- [ ] 14. Integrar y verificar
+- [x] 14. Integrar y verificar
   - [ ]* 14.1 Escribir la prueba de integración del flujo completo
     - Alta de Donante, registro de Donación, apertura del Certificado, acceso rápido desde la Donación y carga inicial de demo con 1 Entidad, 4 Donantes y 6 Donaciones
     - _Requirements: 4.10, 5.4, 5.10, 6.1, 6.2, 8.1, 8.2_
-  - [~] 14.2 Ejecutar `vitest --run`, ESLint y `vite build`, buscar secretos en el repositorio y revisar manualmente teclado, 320 px y la vista previa de impresión en A4
+  - [x] 14.2 Ejecutar `vitest --run`, ESLint y `vite build`, buscar secretos en el repositorio y revisar manualmente teclado, 320 px y la vista previa de impresión en A4
     - _Requirements: 7.3, 7.4, 7.5, 7.6, 10.3, 10.8, 11.1, 11.3, 11.6_
 
-- [~] 15. Checkpoint final
+- [x] 15. Checkpoint final
   - Comprobar que pruebas, ESLint y build pasan. Preguntar al usuario si surgen dudas.
 
 ## Notes
