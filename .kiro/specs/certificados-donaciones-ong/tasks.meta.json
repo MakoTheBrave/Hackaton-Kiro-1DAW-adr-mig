@@ -390,6 +390,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797330533310
+      },
+      {
+        "executionId": "dff11cf6-a595-463b-9634-6cf3f59a4384",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797331524089
+      },
+      {
+        "executionId": "dff11cf6-a595-463b-9634-6cf3f59a4384",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797331658880
       }
     ],
     "13.1 Implementar `ConfirmDialog` accesible y el botón \"Restaurar datos de demo sintéticos\", con aviso de datos de demostración y de fallo del almacén": [
@@ -424,6 +434,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797330800799
+      },
+      {
+        "executionId": "dff11cf6-a595-463b-9634-6cf3f59a4384",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797331659422
+      },
+      {
+        "executionId": "dff11cf6-a595-463b-9634-6cf3f59a4384",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797331734747
       }
     ],
     "15. Checkpoint final": [

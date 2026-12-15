@@ -22,12 +22,18 @@ Proyecto del Hackathon Kiro AWS × Campus Digital FP. El enunciado original del 
 
 Las ONG y entidades sociales trabajan con recursos muy ajustados y dedican mucho tiempo a tareas administrativas. Una de ellas es emitir, donación a donación, los certificados que cada persona donante necesita para deducirse la aportación en el IRPF. Un certificado con datos incompletos (por ejemplo, sin la mención de irrevocabilidad o con un NIF erróneo) puede ser rechazado por la Administración tributaria.
 
+### Impacto social
+
+Cada hora que una ONG ahorra en burocracia es una hora que puede dedicar a su misión. Un certificado correcto a la primera facilita que las personas donantes se deduzcan la aportación, y eso fomenta que sigan donando. La aplicación reduce errores de formato, evita rehacer certificados y no requiere servidor ni licencias, algo relevante para entidades pequeñas con poco presupuesto.
+
 Esta aplicación permite a una entidad:
 
 - Mantener la **ficha de la entidad** (denominación social, NIF, domicilio fiscal y declaración de acogimiento a la Ley 49/2002).
 - Dar de alta **donantes** con validación del NIF, NIE o CIF (formato y carácter de control).
 - Registrar **donaciones en dinero**: fecha, importe, forma de pago (transferencia, tarjeta, Bizum o domiciliación) e indicador de donación periódica.
 - Emitir un **certificado individual** listo para imprimir o guardar como PDF en A4, con los requisitos del artículo 24: identificación de donante y entidad, mención del artículo 16, fecha e importe en cifra y letra, carácter dinerario, destino, irrevocabilidad, lugar y fecha de emisión, sello y código verificador.
+- Presentar el certificado con **aspecto de documento oficial**: doble marco, cabecera con el logotipo y los datos de la entidad, bloque destacado con los requisitos del artículo 24, sello oficial vectorial (SVG) con el texto "SELLO OFICIAL · ENTIDAD BENEFICIARIA DEL MECENAZGO · LEY 49/2002" y pie de verificación. Está optimizado para imprimir en A4 (`@media print`).
+- Mostrar el **logotipo local** de la entidad (`src/assets/logo-entidad.svg`, componente `LogoEntidad`) en la cabecera de la aplicación, en la Ficha de la Entidad y en el certificado.
 
 ### Stack
 
@@ -158,7 +164,8 @@ Estado de cada punto:
 | Contraste (1.4.3, 1.4.11) | Paleta con contraste mínimo de 4,5:1 en texto y 3:1 en componentes, calculado a mano y documentado en `src/styles/index.css` | Pendiente de prueba manual |
 | Tamaño de áreas táctiles | Botones, campos y enlaces de acción de al menos 44×44 px | Implementado |
 | Reducción de movimiento | Regla `prefers-reduced-motion: reduce` | Implementado |
-| Texto alternativo (1.1.1) | La aplicación no usa imágenes de contenido. Los iconos son decorativos con `aria-hidden` | Implementado |
+| Texto alternativo (1.1.1) | El logotipo SVG local (`LogoEntidad`) es una `<img>` con `alt="Logotipo oficial de Fundación Horizonte Verde"` y dimensiones explícitas, en la cabecera, la Ficha de la Entidad y el certificado. Los iconos y el sello oficial SVG son decorativos con `aria-hidden="true"`: el texto del sello ya se lee en la sección "Firma y sello" | Implementado (lectura por lector de pantalla pendiente de prueba manual) |
+| Estructura del certificado (1.3.1) | Un `<h1>` ("Certificado de donación"), secciones con `aria-labelledby` y listas de definición (`dl`) para los datos | Implementado |
 | Información sin depender del color (1.4.1) | Estados como "Periódica / recurrente" y los errores se expresan con texto | Implementado |
 | Anuncios a tecnologías de apoyo (4.1.3) | Región `aria-live` global y anuncio del número de resultados de la búsqueda | Pendiente de prueba manual |
 | Botón de mostrar/ocultar NIF | `aria-pressed` y nombre accesible "Mostrar NIF de {nombre}" | Implementado |
@@ -176,7 +183,8 @@ Estado de cada punto:
 | Tablas en pantallas pequeñas | Por debajo de 640 px cada fila se muestra como tarjeta. Si no, la tabla va en un contenedor con desplazamiento, `tabindex="0"` y nombre accesible | Implementado |
 | Sin desplazamiento horizontal de la página | Texto con `overflow-wrap` y contenedores responsive | Pendiente de prueba manual |
 | Botones cómodos de pulsar | Mínimo 44×44 px | Implementado |
-| Impresión A4 del certificado | `@page { size: A4; margin: 20mm }`, se ocultan cabecera, navegación, pie, botones y avisos, y se evitan saltos de página dentro de los bloques | Pendiente de prueba manual (vista previa de impresión) |
+| Certificado en pantalla pequeña | Marco doble con relleno reducido, cabecera apilada (logotipo sobre los datos) por debajo de 640 px y datos en columna | Pendiente de prueba manual |
+| Impresión A4 del certificado | `@page { size: A4; margin: 20mm }`. Con `@media print` se ocultan la cabecera y navegación de la aplicación, el pie, los botones y los avisos. Se conservan el logotipo y el sello (la cabecera del documento es un `div`, no un `<header>`), el doble marco, el bloque del artículo 24 con borde lateral grueso y fondo gris claro, tamaños compactos y `print-color-adjust: exact` en el sello y el bloque. Se evitan saltos de página dentro de las secciones | Pendiente de prueba manual (vista previa de impresión) |
 
 Para completar las comprobaciones pendientes, abre las herramientas de desarrollo del navegador, activa la vista de dispositivo (320, 768 y 1280 px de ancho) y la vista previa de impresión. Recorre las pantallas solo con teclado (`Tab`, `Mayús+Tab`, `Intro`, `Esc`).
 
@@ -208,6 +216,7 @@ src/
 │                 enmascarado, validación, código verificador y modelo del certificado
 ├── services/     Persistencia en localStorage
 ├── state/        Reducer y contexto de estado
+├── assets/       Logotipo SVG local de la entidad (logo-entidad.svg)
 ├── data/         Datos de demo y textos legales
 ├── types/        Modelo de datos
 └── styles/       Tailwind, accesibilidad y reglas de impresión
@@ -217,7 +226,10 @@ src/
 
 - **Sin pruebas automáticas.** Las herramientas de prueba están instaladas, pero las tareas de prueba de la especificación eran opcionales y no se han escrito. `npm test` termina sin ejecutar ninguna. Las 18 propiedades de corrección de `design.md` no están verificadas automáticamente.
 - **Sin comprobación en navegador.** Las comprobaciones marcadas como "Pendiente de prueba manual" no se han hecho.
-- **El "sello digital" del certificado no es una firma electrónica cualificada.** Es un bloque visual con un código verificador calculado a partir de los datos de la donación.
+- **El sello oficial del certificado no es una firma electrónica cualificada.** Es un gráfico SVG decorativo junto a un código verificador calculado a partir de los datos de la donación. No tiene validez jurídica como firma.
+- **Vista previa de impresión A4 sin comprobar visualmente.** Que el certificado quepa en una página y que el logotipo y el sello se impriman bien no se ha verificado en un navegador.
+- **Texto en arco del sello sin comprobar visualmente.** Se dibuja con `textPath` y `textLength` fijo; su ajuste y legibilidad no se han visto en pantalla ni en papel, y con denominaciones muy largas podría no encajar en el círculo central.
+- **El logotipo es un recurso ficticio** de la entidad de demo, no un distintivo real.
 - **El destino de la donación es un texto fijo** derivado de la entidad ("fines de interés general recogidos en los estatutos"). La ficha de la entidad no tiene un campo para personalizarlo.
 - **Alcance:** solo se ha implementado el núcleo obligatorio del reto. No incluye certificado anual, modelo 182 ni simulador del IRPF.
 - **Dependencias:** `npm audit` informa de vulnerabilidades en dependencias de desarrollo que no se han revisado.

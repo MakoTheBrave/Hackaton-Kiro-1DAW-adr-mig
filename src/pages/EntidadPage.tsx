@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState, type ChangeEvent, type FormEvent } from 'react';
 import { CheckboxField } from '../components/CheckboxField';
 import { LiveRegion } from '../components/LiveRegion';
+import { LogoEntidad } from '../components/LogoEntidad';
 import { TextField } from '../components/TextField';
 import { normalizarIdentificador } from '../lib/identifiers';
 import {
@@ -146,7 +147,10 @@ export default function EntidadPage() {
 
   return (
     <>
-      <h1 className="mb-4 text-2xl font-bold">Ficha de la Entidad</h1>
+      <div className="mb-4 flex items-center gap-3">
+        <LogoEntidad tamano={72} className="shrink-0" />
+        <h1 className="text-2xl font-bold">Ficha de la Entidad</h1>
+      </div>
       <LiveRegion mensaje={anuncio} />
 
       {editando ? (

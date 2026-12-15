@@ -5,6 +5,7 @@ import { useAppState } from '../state/AppStateContext';
 import { ConfirmDialog } from './ConfirmDialog';
 import { Footer } from './Footer';
 import { LiveRegion } from './LiveRegion';
+import { LogoEntidad } from './LogoEntidad';
 
 const NOMBRE_APP = 'Certificados de donaciones ONG';
 
@@ -74,8 +75,14 @@ export function Layout({ children }: { children: ReactNode }) {
         Saltar al contenido
       </a>
       <header className="bg-[color:var(--color-primario)] px-4 py-3 text-[color:var(--color-sobre-primario)]">
-        <p className="text-lg font-bold">{NOMBRE_APP}</p>
-        <p className="text-sm">Datos de demostración sintéticos: no corresponden a personas ni entidades reales.</p>
+        <div className="flex items-center gap-3">
+          {/* Fondo blanco circular: el logotipo mantiene su contraste sobre la barra de color. */}
+          <LogoEntidad tamano={48} className="shrink-0 rounded-full bg-white" />
+          <div>
+            <p className="text-lg font-bold">{NOMBRE_APP}</p>
+            <p className="text-sm">Datos de demostración sintéticos: no corresponden a personas ni entidades reales.</p>
+          </div>
+        </div>
         <nav aria-label="Principal" className="mt-2">
           <ul className="flex flex-wrap gap-x-4">
             {ENLACES.map((enlace) => (
