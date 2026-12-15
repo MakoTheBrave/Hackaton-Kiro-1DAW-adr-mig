@@ -42,12 +42,12 @@ export function SelloOficial({ denominacion, tamano = 132 }: { denominacion: str
       className="sello-oficial shrink-0"
     >
       <circle cx="100" cy="100" r="96" fill="#ffffff" stroke="#14532d" strokeWidth="3" />
-      <circle cx="100" cy="100" r="90" fill="none" stroke="#14532d" strokeWidth="1" />
-      <circle cx="100" cy="100" r="56" fill="none" stroke="#14532d" strokeWidth="1.5" />
+      <circle cx="100" cy="100" r="90" fill="none" stroke="#0b4f6c" strokeWidth="1" />
+      <circle cx="100" cy="100" r="56" fill="none" stroke="#0b4f6c" strokeWidth="1.5" />
       <defs>
         <path id={idArco} d="M 24,100 A 76,76 0 1,1 176,100 A 76,76 0 1,1 24,100" />
       </defs>
-      <text fontSize="9.5" fontWeight="700" fill="#14532d" letterSpacing="0.5">
+      <text fontSize="9.5" fontWeight="700" fill="#0b4f6c" letterSpacing="0.5">
         <textPath href={`#${idArco}`} textLength="452" lengthAdjust="spacing">
           {TEXTO_ARCO}
         </textPath>

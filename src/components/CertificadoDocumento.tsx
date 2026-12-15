@@ -34,7 +34,7 @@ export function CertificadoDocumento({ certificado: c }: { certificado: Certific
           </div>
         </div>
 
-        <section aria-labelledby="cert-art24" className="certificado-art24 mb-4 border-l-8 border-black bg-gray-100 p-3">
+        <section aria-labelledby="cert-art24" className="certificado-art24 mb-4 border-l-8 border-black bg-[color:var(--color-fondo-suave)] p-3">
           <h2 id="cert-art24" className="mb-2 text-lg font-bold">
             Requisitos del artículo 24 de la Ley 49/2002
           </h2>

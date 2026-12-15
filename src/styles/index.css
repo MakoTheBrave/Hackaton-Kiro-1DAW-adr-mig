@@ -5,29 +5,35 @@
 /*
  * Estilos base de la aplicación (mobile-first, WCAG 2.1 AA).
  *
- * Paleta documentada con su contraste (relación de luminancia WCAG) para poder
- * comprobarlo por cálculo. Los valores hexadecimales son la fuente de verdad:
- *   --color-texto         #1f2937 sobre #ffffff  -> 14,7:1  (mín. 4,5:1)
- *   --color-texto-suave   #4b5563 sobre #ffffff  ->  7,6:1  (mín. 4,5:1)
- *   --color-primario      #1d4ed8 sobre #ffffff  ->  6,7:1  (texto y componentes)
- *   --color-sobre-primario #ffffff sobre #1d4ed8 ->  6,7:1  (mín. 4,5:1)
- *   --color-borde         #6b7280 sobre #ffffff  ->  4,8:1  (componentes, mín. 3:1)
- *   --color-error         #b91c1c sobre #ffffff  ->  6,5:1  (mín. 4,5:1)
- *   --color-exito         #166534 sobre #ffffff  ->  7,1:1  (mín. 4,5:1)
- *   --color-foco          #1e3a8a sobre #ffffff  -> 10,4:1  (mín. 3:1)
+ * Paleta "naturaleza": verde bosque (primario) y azul océano (secundario).
+ * Contrastes calculados con la luminancia relativa WCAG; los valores
+ * hexadecimales son la fuente de verdad:
+ *   --color-texto          #14261b sobre #ffffff  -> 15,88:1 (sobre fondo suave 14,43:1; mín. 4,5:1)
+ *   --color-texto-suave    #3d5244 sobre #ffffff  ->  8,44:1 (sobre fondo suave 7,67:1; mín. 4,5:1)
+ *   --color-primario       #14532d sobre #ffffff  ->  9,11:1 (sobre fondo suave 8,28:1)
+ *   --color-sobre-primario #ffffff sobre #14532d  ->  9,11:1 (botones y cabecera; mín. 4,5:1)
+ *   --color-secundario     #0b4f6c sobre #ffffff  ->  8,94:1 (enlaces; sobre fondo suave 8,13:1)
+ *   --color-sobre-secundario #ffffff sobre #0b4f6c ->  8,94:1 (mín. 4,5:1)
+ *   --color-borde          #5f7366 sobre #ffffff  ->  5,08:1 (sobre fondo suave 4,62:1; mín. 3:1)
+ *   --color-error          #b91c1c sobre #ffffff  ->  6,47:1 (sobre fondo suave 5,88:1; mín. 4,5:1)
+ *   --color-exito          #166534 sobre #ffffff  ->  7,13:1 (mín. 4,5:1)
+ *   --color-foco           #0b4f6c sobre #ffffff  ->  8,94:1 (sobre fondo suave 8,13:1; mín. 3:1)
+ * El anillo de foco se dibuja sobre un halo blanco, también en la cabecera verde
+ * (blanco sobre #14532d: 9,11:1).
  */
 :root {
   --color-fondo: #ffffff;
-  --color-fondo-suave: #f3f4f6;
-  --color-texto: #1f2937;
-  --color-texto-suave: #4b5563;
-  --color-primario: #1d4ed8;
+  --color-fondo-suave: #eef6f1;
+  --color-texto: #14261b;
+  --color-texto-suave: #3d5244;
+  --color-primario: #14532d;
   --color-sobre-primario: #ffffff;
-  --color-borde: #6b7280;
+  --color-secundario: #0b4f6c;
+  --color-sobre-secundario: #ffffff;
+  --color-borde: #5f7366;
   --color-error: #b91c1c;
   --color-exito: #166534;
-  --color-foco: #1e3a8a;
-
+  --color-foco: #0b4f6c;
   --tamano-minimo-tactil: 44px;
   --anillo-foco: 3px;
   --separacion-foco: 2px;
@@ -58,8 +64,13 @@
   }
 
   a {
-    color: var(--color-primario);
+    color: var(--color-secundario);
     text-decoration: underline;
+  }
+
+  /* Franja azul océano bajo la cabecera verde bosque (decorativa). */
+  header {
+    border-bottom: 4px solid var(--color-secundario);
   }
 
   /* Foco visible de alto contraste (anillo de 3 px, separación de 2 px).

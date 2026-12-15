@@ -118,7 +118,7 @@ export function Layout({ children }: { children: ReactNode }) {
         <button
           type="button"
           onClick={() => setConfirmando(true)}
-          className="min-h-11 min-w-11 rounded border-2 border-[color:var(--color-borde)] bg-white px-4 py-2 font-semibold"
+          className="min-h-11 min-w-11 rounded border-2 border-[color:var(--color-secundario)] bg-white px-4 py-2 font-semibold text-[color:var(--color-secundario)]"
         >
           Restaurar datos de demo sintéticos
         </button>
