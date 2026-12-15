@@ -1,0 +1,192 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1.1 Crear el proyecto Vite con React y TypeScript estricto, Tailwind CSS, ESLint y Vitest con `fast-check`, React Testing Library, jsdom y `vitest-axe`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326761582
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326775652
+      }
+    ],
+    "1.2 Crear los estilos base en `src/styles/index.css`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326761739
+      }
+    ],
+    "2.1 Implementar `identifiers.ts` con `normalizarIdentificador` y `validarIdentificador` para NIF, NIE y CIF": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326761849
+      }
+    ],
+    "2.4 Implementar `money.ts` con `parsearImporte`, `formatearEuros` y `parsearEuros`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326761939
+      }
+    ],
+    "2.7 Implementar `dates.ts` con `validarFechaDonacion` y `formatearFechaLarga`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326762029
+      }
+    ],
+    "2.9 Implementar `moneyWords.ts` con `importeEnLetra` en español de España": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326762119
+      }
+    ],
+    "2.11 Implementar `mask.ts` (`enmascararIdentificador` y la función pura de alternar visibilidad) y `search.ts` (`normalizarBusqueda` y `filtrarDonantes`)": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326762231
+      }
+    ],
+    "2.14 Implementar `verifier.ts` con `codigoVerificador` determinista (formato `CV-XXXX-XXXX-XXXX`) y `ids.ts` para identificadores internos únicos": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326762336
+      }
+    ],
+    "3. Checkpoint: dominio puro": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326762523
+      }
+    ],
+    "4.1 Crear `data/demo.ts` y `data/legalTexts.ts`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326762694
+      }
+    ],
+    "4.2 Implementar `services/storage.ts` con `cargarEstado`, `guardarEstado` y `esAppState`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326762828
+      }
+    ],
+    "4.5 Implementar `state/reducer.ts` y `state/AppStateContext.tsx`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326762971
+      }
+    ],
+    "5.1 Implementar `lib/validation.ts` con `validarEntidad`, `validarDonante` y `validarDonacion`, con mensajes en español de España": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326763061
+      }
+    ],
+    "6.1 Implementar `lib/certificate.ts` con `construirCertificado` y `CertificadoModelo`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326763142
+      }
+    ],
+    "7. Checkpoint: estado, persistencia y certificado": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326763222
+      }
+    ],
+    "8.1 Implementar `lib/hashRouter.ts`, `Layout`, `Footer`, `LiveRegion`, `TextField`, `SelectField`, `CheckboxField`, `ResponsiveTable` y `DataProtectionNotice`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326763304
+      }
+    ],
+    "8.2 Implementar `AvisoLegalPage` y `PrivacidadPage`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326763386
+      }
+    ],
+    "9.1 Implementar `EntidadPage` con vista de detalle y formulario de edición": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326763480
+      }
+    ],
+    "10.1 Implementar `DonantesPage` con listado, búsqueda y `MaskedIdentifier`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326763582
+      }
+    ],
+    "10.2 Implementar `DonanteNuevoPage` con formulario de alta, Cláusula Informativa y consentimiento desmarcado por defecto": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326763680
+      }
+    ],
+    "11.1 Implementar `DonacionNuevaPage` con formulario, acceso rápido para crear Donante y regreso con el Donante seleccionado": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326763768
+      }
+    ],
+    "11.2 Implementar `DonacionesPage` con listado, importe en formato español, indicador de periodicidad y enlace al Certificado": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326763931
+      }
+    ],
+    "12.1 Implementar `CertificadoPage` y `CertificadoDocumento` con botón \"Imprimir / Guardar PDF\" que llama a `window.print()`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326764074
+      }
+    ],
+    "13.1 Implementar `ConfirmDialog` accesible y el botón \"Restaurar datos de demo sintéticos\", con aviso de datos de demostración y de fallo del almacén": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326764186
+      }
+    ],
+    "14.2 Ejecutar `vitest --run`, ESLint y `vite build`, buscar secretos en el repositorio y revisar manualmente teclado, 320 px y la vista previa de impresión en A4": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326764276
+      }
+    ],
+    "15. Checkpoint final": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797326764351
+      }
+    ]
+  }
+}
