@@ -15,7 +15,7 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
     - Definir la paleta con contraste mínimo, `:focus-visible` de alto contraste, tamaños mínimos de 44x44 px, `prefers-reduced-motion` y las reglas `@page` y `@media print` para A4
     - _Requirements: 7.3, 7.4, 7.5, 7.6, 10.3, 10.4, 10.5, 10.6, 10.8_
 
-- [ ] 2. Implementar el dominio puro en `src/lib`
+- [x] 2. Implementar el dominio puro en `src/lib`
   - [x] 2.1 Implementar `identifiers.ts` con `normalizarIdentificador` y `validarIdentificador` para NIF, NIE y CIF
     - _Requirements: 2.1, 2.2, 2.3, 2.4, 2.5_
   - [ ]* 2.2 Escribir la prueba de propiedades de validez de identificadores
@@ -58,15 +58,15 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
     - **Property 15: El Código Verificador es estable y único**
     - **Validates: Requirements 6.9, 6.10**
 
-- [~] 3. Checkpoint: dominio puro
+- [x] 3. Checkpoint: dominio puro
   - Ejecutar las pruebas con `vitest --run` y comprobar que pasan. Preguntar al usuario si surgen dudas.
 
 - [ ] 4. Implementar datos de demo, persistencia y estado
-  - [~] 4.1 Crear `data/demo.ts` y `data/legalTexts.ts`
+  - [x] 4.1 Crear `data/demo.ts` y `data/legalTexts.ts`
     - 1 Entidad "Fundación Horizonte Verde" con NIF `G00000000`, 4 Donantes (una persona jurídica y un NIE) y 6 Donaciones que cubren las cuatro Formas de Pago y al menos una recurrente, todo sintético
     - Redactar el Aviso Legal y la Política de Privacidad completos, indicando que son textos orientativos y que los datos se guardan solo en el navegador
     - _Requirements: 1.7, 2.6, 8.2, 8.3, 8.4, 8.5, 9.3, 9.4, 9.5, 9.6, 9.7_
-  - [~] 4.2 Implementar `services/storage.ts` con `cargarEstado`, `guardarEstado` y `esAppState`
+  - [-] 4.2 Implementar `services/storage.ts` con `cargarEstado`, `guardarEstado` y `esAppState`
     - Validar la estructura al leer, cargar la demo si los datos son inválidos y tratar `localStorage` no disponible o lleno
     - _Requirements: 1.3, 8.1, 8.9, 8.10, 11.4_
   - [ ]* 4.3 Escribir la prueba de propiedades de ida y vuelta del estado guardado
@@ -85,8 +85,8 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
     - **Property 18: La restauración de demo es idempotente**
     - **Validates: Requirements 8.6**
 
-- [ ] 5. Implementar la validación de formularios
-  - [~] 5.1 Implementar `lib/validation.ts` con `validarEntidad`, `validarDonante` y `validarDonacion`, con mensajes en español de España
+- [x] 5. Implementar la validación de formularios
+  - [x] 5.1 Implementar `lib/validation.ts` con `validarEntidad`, `validarDonante` y `validarDonacion`, con mensajes en español de España
     - Incluir declaración de acogimiento, consentimiento, identificador duplicado, importe, fecha y Donante seleccionado
     - _Requirements: 1.4, 1.5, 1.6, 4.6, 4.7, 4.8, 4.9, 5.5, 5.6, 5.7, 5.8_
   - [ ]* 5.2 Escribir la prueba de propiedades de campos obligatorios vacíos

@@ -142,6 +142,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326762523
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329254287
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329333091
       }
     ],
     "4.1 Crear `data/demo.ts` y `data/legalTexts.ts`": [
@@ -149,6 +159,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326762694
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328975926
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329146063
       }
     ],
     "4.2 Implementar `services/storage.ts` con `cargarEstado`, `guardarEstado` y `esAppState`": [
@@ -156,6 +176,11 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326762828
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329339110
       }
     ],
     "4.5 Implementar `state/reducer.ts` y `state/AppStateContext.tsx`": [
@@ -170,6 +195,16 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797326763061
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329153143
+      },
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329248475
       }
     ],
     "6.1 Implementar `lib/certificate.ts` con `construirCertificado` y `CertificadoModelo`": [
@@ -268,6 +303,20 @@
         "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
         "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
         "timestamp": 1797327986461
+      }
+    ],
+    "2. Implementar el dominio puro en `src/lib`": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797328963999
+      }
+    ],
+    "5. Implementar la validación de formularios": [
+      {
+        "executionId": "1f6d18b2-c8e5-491c-9b8e-fd4c205919c9",
+        "chatSessionId": "sess_8edfb8d7-9f48-4d72-81d4-a6852729c61b",
+        "timestamp": 1797329248559
       }
     ]
   }
