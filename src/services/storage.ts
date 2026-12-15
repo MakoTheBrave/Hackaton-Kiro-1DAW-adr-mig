@@ -56,7 +56,9 @@ function esDonante(valor: unknown): valor is Donante {
 /** Comprueba el formato AAAA-MM-DD y que la fecha exista en el calendario. */
 function esFechaIso(valor: unknown): valor is string {
   if (!esTexto(valor) || !/^\d{4}-\d{2}-\d{2}$/.test(valor)) return false;
-  const [anio, mes, dia] = valor.split('-').map(Number);
+  const anio = Number(valor.slice(0, 4));
+  const mes = Number(valor.slice(5, 7));
+  const dia = Number(valor.slice(8, 10));
   const fecha = new Date(Date.UTC(anio, mes - 1, dia));
   return (
     fecha.getUTCFullYear() === anio && fecha.getUTCMonth() === mes - 1 && fecha.getUTCDate() === dia

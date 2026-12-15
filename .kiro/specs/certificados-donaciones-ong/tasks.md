@@ -66,7 +66,7 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
     - 1 Entidad "Fundación Horizonte Verde" con NIF `G00000000`, 4 Donantes (una persona jurídica y un NIE) y 6 Donaciones que cubren las cuatro Formas de Pago y al menos una recurrente, todo sintético
     - Redactar el Aviso Legal y la Política de Privacidad completos, indicando que son textos orientativos y que los datos se guardan solo en el navegador
     - _Requirements: 1.7, 2.6, 8.2, 8.3, 8.4, 8.5, 9.3, 9.4, 9.5, 9.6, 9.7_
-  - [-] 4.2 Implementar `services/storage.ts` con `cargarEstado`, `guardarEstado` y `esAppState`
+  - [x] 4.2 Implementar `services/storage.ts` con `cargarEstado`, `guardarEstado` y `esAppState`
     - Validar la estructura al leer, cargar la demo si los datos son inválidos y tratar `localStorage` no disponible o lleno
     - _Requirements: 1.3, 8.1, 8.9, 8.10, 11.4_
   - [ ]* 4.3 Escribir la prueba de propiedades de ida y vuelta del estado guardado
@@ -75,7 +75,7 @@ Plan en TypeScript con React, Vite y Tailwind CSS. Se implementa primero el domi
   - [ ]* 4.4 Escribir la prueba de propiedades de carga robusta del almacén
     - **Property 17: La carga del almacén nunca falla y siempre devuelve un estado válido**
     - **Validates: Requirements 8.1, 8.9, 11.4**
-  - [~] 4.5 Implementar `state/reducer.ts` y `state/AppStateContext.tsx`
+  - [-] 4.5 Implementar `state/reducer.ts` y `state/AppStateContext.tsx`
     - Acciones `entidad/guardar`, `donante/crear`, `donacion/crear` y `demo/restaurar`, persistencia en cada cambio y aviso si falla el almacén
     - _Requirements: 1.3, 4.10, 5.10, 8.1, 8.6, 8.10_
   - [ ]* 4.6 Escribir la prueba de propiedades de unicidad de identificadores internos
